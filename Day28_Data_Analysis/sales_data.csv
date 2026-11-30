@@ -1,0 +1,91 @@
+order_id,date,region,product,category,units,unit_price,discount,salesperson,rating
+1001,2026-07-02,North,Notebook,Office,38,4.5,0,Omar,
+1002,2026-07-07,North,Notebook,Office,6,4.5,0.1,Omar,
+1003,2026-07-09,East,Desk,Furniture,1,340.0,0,Chen,3
+1004,2026-07-15,East,Backpack,Accessories,58,55.0,0,Chen,4
+1005,2026-07-17,West,Chair,Furniture,3,180.0,0.1,Diego,5
+1006,2026-07-17,South,Pen Pack,Office,39,7.9,0,Lena,3
+1007,2026-07-17,East,Monitor,Electronics,2,260.0,0,Chen,5
+1008,2026-07-17,East,Notebook,Office,8,4.5,0,Chen,5
+1009,2026-07-18,East,Desk,Furniture,2,340.0,0,Priya,
+1010,2026-07-21,West,Desk,Furniture,3,340.0,0.1,Sara,5
+1011,2026-07-27,North,Laptop,Electronics,1,950.0,0.05,Alice,5
+1012,2026-07-28,North,Headphones,Electronics,2,120.0,0.1,Alice,4
+1013,2026-07-29,South,Monitor,Electronics,2,260.0,0,Lena,
+1014,2026-07-29,North,Pen Pack,Office,56,7.9,0,Alice,2
+1015,2026-07-31,East,Backpack,Accessories,9,55.0,0,Chen,4
+1016,2026-08-01,West,Monitor,Electronics,2,260.0,0,Sara,
+1017,2026-08-01,North,Backpack,Accessories,56,55.0,0.1,Alice,
+1018,2026-08-02,East,Headphones,Electronics,,120.0,0,Chen,
+1019,2026-08-03,South,Laptop,Electronics,3,950.0,0,Lena,
+1020,2026-08-03,West,Monitor,Electronics,1,260.0,0.05,Sara,5
+1021,2026-08-08,North,Desk,Furniture,1,340.0,0.05,Omar,5
+1022,2026-08-09,North,Headphones,Electronics,3,120.0,0,Alice,
+1023,2026-08-20,North,Notebook,Office,27,4.5,0.05,Alice,
+1024,2026-08-21,North,Pen Pack,Office,20,7.9,0,Omar,
+1025,2026-08-21,South,Chair,Furniture,3,180.0,0.1,Bruno,2
+1026,2026-08-21,East,Headphones,Electronics,3,120.0,0.1,Priya,4
+1027,2026-08-22,North,Desk,Furniture,3,340.0,0.1,Omar,2
+1028,2026-08-22,South,Chair,Furniture,3,180.0,0.1,Lena,5
+1029,2026-08-23,South,Monitor,Electronics,4,260.0,0,Bruno,4
+1030,2026-08-27,East,Laptop,Electronics,2,950.0,0,Chen,5
+1031,2026-08-28,South,Chair,Furniture,2,180.0,0.1,Bruno,3
+1032,2026-09-02,North,Monitor,Electronics,2,260.0,0,Omar,
+1033,2026-09-03,North,Headphones,Electronics,2,120.0,0,Alice,
+1034,2026-09-04,West,Monitor,Electronics,3,260.0,0,Diego,
+1035,2026-09-07,West,Monitor,Electronics,3,260.0,0,Sara,2
+1036,2026-09-09,East,Monitor,Electronics,4,260.0,0,Priya,
+1037,2026-09-16,West,Desk,Furniture,1,340.0,0,Diego,5
+1038,2026-09-16,South,Laptop,Electronics,4,950.0,0.1,Lena,4
+1039,2026-09-17,South,Pen Pack,Office,34,7.9,0.1,Bruno,4
+1040,2026-09-23,South,Chair,Furniture,2,180.0,0,Bruno,4
+1041,2026-09-23,North,Backpack,Accessories,13,55.0,0.1,Alice,3
+1042,2026-09-25,West,Laptop,Electronics,1,950.0,0,Sara,2
+1043,2026-09-27,East,Desk,Furniture,3,340.0,0,Chen,2
+1044,2026-10-02,East,Headphones,Electronics,2,120.0,0.05,Chen,3
+1045,2026-10-04,North,Headphones,Electronics,2,120.0,0.1,Omar,4
+1046,2026-10-04,West,Laptop,Electronics,3,950.0,0.05,Sara,5
+1047,2026-10-04,North,Chair,Furniture,4,180.0,0.05,Alice,2
+1048,2026-10-05,East,Laptop,Electronics,1,950.0,0,Chen,
+1049,2026-10-05,South,Monitor,Electronics,1,260.0,0,Lena,5
+1050,2026-10-08,North,Chair,Furniture,4,180.0,0.1,Omar,4
+1051,2026-10-08,West,Notebook,Office,51,4.5,0.1,Sara,3
+1052,2026-10-08,East,Notebook,Office,18,4.5,0,Chen,4
+1053,2026-10-09,West,Monitor,Electronics,,260.0,0.05,Diego,3
+1054,2026-10-11,West,Headphones,Electronics,3,120.0,0,Sara,4
+1055,2026-10-11,North,Laptop,Electronics,3,950.0,0.05,Alice,5
+1056,2026-10-12,West,Monitor,Electronics,2,260.0,0,Diego,4
+1057,2026-10-13,East,Backpack,Accessories,13,55.0,0.1,Priya,3
+1058,2026-10-15,West,Monitor,Electronics,2,260.0,0,Sara,5
+1059,2026-10-20,East,Notebook,Office,21,4.5,0,Priya,5
+1060,2026-10-25,East,Pen Pack,Office,9,7.9,0.1,Priya,5
+1061,2026-10-26,North,Monitor,Electronics,3,260.0,0,Omar,5
+1062,2026-10-27,North,Desk,Furniture,1,340.0,0,Alice,5
+1063,2026-10-28,East,Backpack,Accessories,19,55.0,0,Priya,3
+1064,2026-10-29,North,Notebook,Office,25,4.5,0,Alice,
+1065,2026-11-02,East,Monitor,Electronics,4,260.0,0,Chen,5
+1066,2026-11-02,North,Desk,Furniture,1,340.0,0.05,Omar,5
+1067,2026-11-02,South,Notebook,Office,5,4.5,0,Lena,3
+1068,2026-11-04,North,Chair,Furniture,4,180.0,0,Omar,4
+1069,2026-11-05,South,Backpack,Accessories,41,55.0,0.05,Bruno,5
+1070,2026-11-05,East,Headphones,Electronics,3,120.0,0,Chen,5
+1071,2026-11-11,North,Backpack,Accessories,37,55.0,0,Omar,5
+1072,2026-11-12,North,Notebook,Office,54,4.5,0,Omar,5
+1073,2026-11-15,South,Notebook,Office,43,4.5,0.05,Lena,
+1074,2026-11-17,East,Desk,Furniture,1,340.0,0,Chen,
+1075,2026-11-26,West,Monitor,Electronics,3,260.0,0,Diego,
+1076,2026-11-27,West,Pen Pack,Office,58,7.9,0.05,Diego,4
+1077,2026-11-30,South,Desk,Furniture,4,340.0,0.05,Lena,4
+1078,2026-12-07,West,Chair,Furniture,3,180.0,0,Sara,3
+1079,2026-12-10,South,Chair,Furniture,1,180.0,0.1,Bruno,2
+1080,2026-12-13,North,Laptop,Electronics,3,950.0,0,Alice,5
+1081,2026-12-14,East,Desk,Furniture,2,340.0,0,Priya,
+1082,2026-12-16,East,Pen Pack,Office,22,7.9,0,Chen,5
+1083,2026-12-16,South,Laptop,Electronics,2,950.0,0,Bruno,4
+1084,2026-12-18,East,Monitor,Electronics,3,260.0,0,Priya,
+1085,2026-12-20,West,Backpack,Accessories,49,55.0,0.05,Diego,2
+1086,2026-12-22,North,Notebook,Office,50,4.5,0,Omar,2
+1087,2026-12-24,North,Laptop,Electronics,1,950.0,0.1,Alice,2
+1088,2026-12-25,West,Pen Pack,Office,22,7.9,0,Sara,
+1089,2026-12-26,South,Monitor,Electronics,3,260.0,0.1,Lena,2
+1090,2026-12-26,South,Notebook,Office,42,4.5,0.05,Lena,4
